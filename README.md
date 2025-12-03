@@ -14,3 +14,21 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+👋 Hi, I’m Babatunde Matthew — a Full-Stack Developer based in Nigeria.
+I specialize in building reliable, secure, and scalable solutions using PHP and Laravel. I love turning ideas into fully functional digital products, and I'm always exploring new technologies to level up my craft.
+
+🔨 Skills & Tools
+
+Backend: PHP, Laravel, MySQL
+
+Frontend: HTML, CSS, JavaScript
+
+Other: REST APIs, Git/GitHub, Linux, cPanel, hosting setup
+
+Interests: Fintech, e-commerce, automation, SaaS development
+
+🌱 Currently working on:
+Improving architecture patterns, API efficiency, and building more open-source tools.
+
+🌍 Open to:
+Freelance projects, collaborations, open-source contributions.
